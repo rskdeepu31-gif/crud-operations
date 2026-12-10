@@ -1,42 +1,55 @@
-body > table{
+
+body > table {
     width: 80%;
+    margin: 30px auto;
 }
-table{
+
+table {
     border-collapse: collapse;
 }
-table.list{
+
+table.list {
     width: 100%;
 }
-td, th{
+
+td, th {
     border: 1px solid #dddddd;
     text-align: left;
     padding: 8px;
 }
-tr:nth-child(even),table.list thead>tr{
+
+tr:nth-child(even),
+table.list thead > tr {
     background-color: #dddddd;
 }
-input[type=text], input[type=number] {
+
+input[type="text"],
+input[type="number"] {
     width: 100%;
     padding: 12px 20px;
-    margin: 8px 0px;
+    margin: 8px 0;
     display: inline-block;
     border: 1px solid #ccc;
     border-radius: 4px;
-    cursor: pointer;
+    box-sizing: border-box;
 }
-form div.form-action-buttons{
+
+form div.form-action-buttons {
     text-align: right;
 }
-a{
+
+a {
     cursor: pointer;
     text-decoration: underline;
     color: #0000ee;
-    margin-right: 4px;   
+    margin-right: 4px;
 }
-label.validation-error{
+
+label.validation-error {
     color: red;
     margin-left: 5px;
 }
-.hide{
+
+.hide {
     display: none;
 }

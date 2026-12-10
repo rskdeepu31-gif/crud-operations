@@ -1,47 +1,72 @@
 
+<!DOCTYPE html>
 <html lang="en">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+
+    <title>CRUD Operation</title>
+
     <link rel="stylesheet" href="styles.css">
-    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css">
-    <title>crud operation</title>
+
+    <link rel="stylesheet"
+    href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css">
 </head>
 
 <body>
 
+    <div class="container mt-5">
 
-    <table>
-        <tr>
-            <td>
-                <form onsubmit="event.preventDefault();onFormSubmit();" autocomplete="off">
-                    <div>
+        <h2 class="text-center mb-4">Employee Management System</h2>
+
+        <div class="row">
+
+            <!-- Employee Form -->
+            <div class="col-md-4">
+
+                <form onsubmit="event.preventDefault(); onFormSubmit();" autocomplete="off">
+
+                    <div class="form-group">
                         <label>Full Name</label>
-                        <input type="text" name="fullName" id="fullName">
+                        <input type="text" class="form-control"
+                        name="fullName" id="fullName">
                     </div>
-                    <div>
+
+                    <div class="form-group">
                         <label>Emp Code</label>
-                        <input type="text" name="empCode" id="empCode">
+                        <input type="text" class="form-control"
+                        name="empCode" id="empCode">
                     </div>
-                    <div>
+
+                    <div class="form-group">
                         <label>Salary</label>
-                        <input type="text" name="salary" id="salary">
+                        <input type="number" class="form-control"
+                        name="salary" id="salary">
                     </div>
-                    <div>
+
+                    <div class="form-group">
                         <label>City</label>
-                        <input type="text" name="city" id="city">
+                        <input type="text" class="form-control"
+                        name="city" id="city">
                     </div>
 
                     <div class="form-action-buttons">
-                        <input type="submit" value="Submit">
+                        <input type="submit" class="btn btn-primary"
+                        value="Submit">
                     </div>
+
                 </form>
-            </td>
-            <td>
-                <table class="list" id="employeeList">
-                    <thead>
+
+            </div>
+
+            <!-- Employee Table -->
+            <div class="col-md-8">
+
+                <table class="table table-bordered table-striped"
+                id="employeeList">
+
+                    <thead class="thead-dark">
                         <tr>
                             <th>Full Name</th>
                             <th>Emp Code</th>
@@ -51,17 +76,19 @@
                             <th>Delete</th>
                         </tr>
                     </thead>
+
                     <tbody>
-
                     </tbody>
+
                 </table>
-            </td>
-        </tr>
-    </table>
 
+            </div>
 
+        </div>
+
+    </div>
 
     <script src="function.js"></script>
-</body>
 
+</body>
 </html>
